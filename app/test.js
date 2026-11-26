@@ -8,5 +8,6 @@ if (!apiKey) {
 }
 
 const encodedKey = Buffer.from(apiKey, 'utf8').toString('base64');
-print(encodedKey);
 
+
+console.log(`API_KEY is aanwezig: ${apiKey}`);
